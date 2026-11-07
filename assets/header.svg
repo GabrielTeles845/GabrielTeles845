@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Gabriel Teles, full-stack developer">
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="1200" height="240" rx="16" fill="#0b0b0c"/>
+<g>
+<rect x="880" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="880" y="110" width="10" height="90" rx="5" fill="#facc15"/>
+<rect x="910" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="910" y="70" width="10" height="130" rx="5" fill="#facc15"/>
+<rect x="940" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="940" y="140" width="10" height="60" rx="5" fill="#facc15"/>
+<rect x="970" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="970" y="90" width="10" height="110" rx="5" fill="#facc15"/>
+<rect x="1000" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="1000" y="55" width="10" height="145" rx="5" fill="#facc15"/>
+<rect x="1030" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="1030" y="120" width="10" height="80" rx="5" fill="#facc15"/>
+<rect x="1060" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="1060" y="80" width="10" height="120" rx="5" fill="#facc15"/>
+<rect x="1090" y="40" width="10" height="160" rx="5" fill="#1c1c20"/><rect x="1090" y="100" width="10" height="100" rx="5" fill="#facc15"/>
+</g>
+<text x="64" y="118" class="t" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#f4f4f5">Gabriel Teles</text>
+<rect x="66" y="140" width="64" height="6" rx="3" fill="#facc15"/>
+<text x="64" y="186" class="t" font-size="24" fill="#a1a1aa">Full-stack developer · Goiânia, Brazil</text>
+</svg>
