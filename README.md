@@ -4,9 +4,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FACC15&center=true&vCenter=true&width=720&height=40&lines=I+build+the+screen+and+the+API+behind+it;One+of+two+devs+on+a+payments+platform;Three+years+of+QA+before+writing+code;Mensio%3A+my+Mac%2C+live%2C+in+the+menu+bar" alt="I build the screen and the API behind it">
 
-<a href="https://telos-portfolio.vercel.app/en"><img align="middle" src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge&logo=vercel&logoColor=FACC15" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/gabriel-teles-5a0961156"><img align="middle" src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=FACC15" alt="LinkedIn"></a>
-<a href="https://github.com/GabrielTeles845/mensio"><img align="middle" src="https://img.shields.io/badge/Mensio-18181b?style=for-the-badge&logo=apple&logoColor=FACC15" alt="Mensio"></a>
+<a href="https://telos-portfolio.vercel.app/en"><img align="middle" src="assets/badge-portfolio.svg" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/gabriel-teles-5a0961156"><img align="middle" src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
+<a href="https://github.com/GabrielTeles845/mensio"><img align="middle" src="assets/badge-mensio.svg" alt="Mensio"></a>
 
 </div>
 
